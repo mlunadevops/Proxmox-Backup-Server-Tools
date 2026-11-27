@@ -4,9 +4,9 @@
 
 | Case | Title | Description |
 | :--- | :--- | :--- |
-| **01** | [Prepare Disks](./1.prepare disks/) | Crear arreglo de discos RAID . |
+| **01** | [1. Prepare Disks](./1.prepare%20disks/)| Conecta Chatbox   |
 | **02** | [Packet Tracert & VS CODE](./prepare disks/) | Conecta Packet Tracert con MCP |
-| **03** | [Conectar Chatbox usando Openrouter](./2.case-03-Chatbox-Openrouter-MCP/) | Conecta Chatbox   |
+| **03** | 
 | **04** | [GNS3 AI](./case04-GNS3-AI/) | Conexion GNS3 MCP. |
 | **05** | [MCP Servers](./case05-MCP-Servers/) | MCP Servers Foundations |
 | **06** | [Dockers](./case06-Dockers/) | Dockers Foundations |
@@ -15,6 +15,7 @@
 
 
 
+1.prepare disks
 
 
 # Proxmox-Backup-Server-Tools
