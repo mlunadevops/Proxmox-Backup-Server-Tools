@@ -56,17 +56,12 @@ The script is designed for Proxmox Backup Server (PBS) and will give options to 
 **1.1)** Run the following command:
 
 ```text
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pbs-install.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/3.autoregister/autoregister.sh)"
 ```
 
 ![PBS Post-Install](images/01PBS.png)
 
-**1.2) This scripts (prepare.sh), create a datastore and prepare the physical disk in RAID 1 or alone if you want.**
 
-```text
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/1.prepare%20disks/prepare.sh)"
-```
-![Implementar Datastores](images/02curl.png)
 
 
 
