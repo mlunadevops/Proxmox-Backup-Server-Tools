@@ -10,7 +10,9 @@
 
 ## 1. Introduction and Theoretical Framework
 
-This script automates the creation of a Service Account within Proxmox Backup Server (PBS). It is designed to follow the principle of **"least privilege,"** creating a dedicated user with access only to a specific datastore rather than using the administrative root account. Script Description: PBS Service Account Creator (este script corre en PBS).
+This script automates the creation of a Service Account within Proxmox Backup Server (PBS). It is designed to follow the principle of **"least privilege,"** creating a dedicated user with access only to a specific datastore rather than using the administrative root account. 
+
+**Script Description:** PBS Service Account Creator **(este script corre en PBS)**.
 
 Este script crea una cuenta de servicio dentro de PBS, creando un usuario dedicado con acceso especifico al datastore creado en el paso 1.
 
