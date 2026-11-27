@@ -5,7 +5,7 @@
 | Case | Title | Description |
 | :--- | :--- | :--- |
 | **01** | [1. Prepare Disks](./1.prepare%20disks/)| Preparar los discos RAID 1  |
-| **02** | [2. Crear Usuario](./2.creating%user/)| Crear el usuario de Respaldo  |
+| **02** | [2. Creating User](./2.creating%20user/)| Crear el usuario de Respaldo  |
 | **03** | 
 | **04** | [GNS3 AI](./case04-GNS3-AI/) | Conexion GNS3 MCP. |
 | **05** | [MCP Servers](./case05-MCP-Servers/) | MCP Servers Foundations |
@@ -14,7 +14,7 @@
 | **08** | [Generar Docker Cisco Ansible IOS](./case-08-Docker-Cisco-Ansible-IOS/) | Convierte un MD a Word usando Phyton |
 
 
-[2. Creating User](./2.creating%20user/)
+
 1.prepare disks
 
 
