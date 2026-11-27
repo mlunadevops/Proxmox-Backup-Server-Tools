@@ -49,7 +49,7 @@ The script uses these variables to perform two main actions:
 **2.1) Create the working folder and enter it::**
 
 ```text
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/2.creating%20user/create_user.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/2.creating%20user/user.sh)"
 ```
 
 
