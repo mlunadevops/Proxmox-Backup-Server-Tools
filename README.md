@@ -7,12 +7,6 @@
 | **01** | [1. Prepare Disks](./1.prepare%20disks/)| Preparar los discos RAID 1  |
 | **02** | [2. Creating User](./2.creating%20user/)| Crear el usuario de Respaldo  |
 | **03** | 
-| **04** | [GNS3 AI](./case04-GNS3-AI/) | Conexion GNS3 MCP. |
-| **05** | [MCP Servers](./case05-MCP-Servers/) | MCP Servers Foundations |
-| **06** | [Dockers](./case06-Dockers/) | Dockers Foundations |
-| **07** | [Generar un Archivo Word desde Markdown usando Phyton](./case-03-Markdown-Word-Using-Phyton/) | Convierte un MD a Word usando Phyton |
-| **08** | [Generar Docker Cisco Ansible IOS](./case-08-Docker-Cisco-Ansible-IOS/) | Convierte un MD a Word usando Phyton |
-
 
 
 1.prepare disks
