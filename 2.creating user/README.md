@@ -6,13 +6,7 @@
 
 ---
 
-## CONTENIDOS:
-
-| Case | Title | Description |
-| :--- | :--- | :--- |
-| **01** | [Claude & n8n AI Agents](./case-01-Google-Auth/) | Agentes Claude . |
-
-[Google](https://www.google.com)
+## CONTENT:
 
 ## 1. Introduction and Theoretical Framework
 
@@ -55,32 +49,7 @@ The script uses these variables to perform two main actions:
 **2.1) Create the working folder and enter it::**
 
 ```text
-python3 -m venv csr1kv
-```
 
-**1.2) Enter the virtual environment:**
-
-```text
-cd csr1kv
-```
-
-**Part 3:** Use the pyATS Testing Library
-
-**3.1) Install pyATS**
-
-Inside the virtual environment (make sure you see (csr1kv) in your terminal), run:
-
-```text
-pip3 install pyats[full]
-```
-
-
-**3.2) Verify the installation**
-
-Verify that it was installed correctly by running:
-
-```text
-pyats --help
 ```
 
 
