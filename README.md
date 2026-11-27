@@ -5,7 +5,7 @@
 | Case | Title | Description |
 | :--- | :--- | :--- |
 | **01** | [1. Prepare Disks](./1.prepare%20disks/)| Preparar los discos RAID 1  |
-| **02** | [Packet Tracert & VS CODE](./prepare disks/) | Conecta Packet Tracert con MCP |
+| **02** | [2. Crear Usuario](./2.creating%user/)| Crear el usuario de Respaldo  |
 | **03** | 
 | **04** | [GNS3 AI](./case04-GNS3-AI/) | Conexion GNS3 MCP. |
 | **05** | [MCP Servers](./case05-MCP-Servers/) | MCP Servers Foundations |
