@@ -20,10 +20,15 @@ This script automates the process of connecting a Proxmox Virtual Environment (P
 Variables:
 
 **PBS_IP:** Captures the network address of the destination server. (PBS) Tells PVE where to find the Backup Server on the network.
+
 **STORE:**  Defines the specific target folder on the PBS. Points PVE to the correct backup destination (Datastore).
+
 **FINGERPRINT:** Provides the SHA-256 SSL certificate string. Ensures the connection is secure and encrypted (Certificate Pinning).
+
 **PBS_USER:** Identifies the service account being used, Authenticates the connection (usually user@pbs).
+
 **PASS:** Stores the account's password securely, Grants access to the Datastore for writing/reading backups.
+
 **STORAGE_ID:** Hardcoded as "Servidor-PBS",Sets the Local Name that will appear in the Proxmox VE "Storage" list.
 
 Key Functionalities
