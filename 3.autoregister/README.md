@@ -14,6 +14,8 @@
 
 ## 1. Introduction and Theoretical Framework
 
+Requisito obtener el Fingerprint desde PBS.
+
 ![PBS Fingerprint](images/01PBSregister.png)
 
 
