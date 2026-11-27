@@ -38,32 +38,21 @@ Key Functionalities
 
 **Path Mapping:** Correctly maps the permission to the internal PBS path format: /datastore/DATASTORE_NAME.
 
-Use Case
+Use Case:
+
 Use this script when you need to connect a Proxmox VE (PVE) node to your Backup Server. Instead of sharing the master password, you create a unique user for that specific node and its designated storage.
 
-Logic & Flow
+Logic & Flow:
+
 The script uses these variables to perform two main actions:
 
-User Creation: Uses $NEW_USER and $NEW_PASS to register the account.
+**User Creation:** Uses **$NEW_USER** and **$NEW_PASS** to register the account.
 
-Permission Assignment: Uses $DATASTORE and $NEW_USER to link the account to a specific storage area with the DatastoreBackup role.
+**Permission Assignment:** Uses **$DATASTORE** and **$NEW_USER** to link the account to a specific storage area with the DatastoreBackup role.
 
+## 2. IMPLEMENTATION:
 
-
-
-
-
-
-## 2. Topology and BGP Neighbor Establishment
-
-![BGP WEIGTH](images/01Topologia.jpg)
-
-## 3. IMPLEMENTATION:
-
-**Parts 1 and 2:** Create a Python virtual environment (venv).
-We are going to create an "isolated space" to install pyATS without affecting the VM's base system.
-
-**1.1) Create the working folder and enter it::**
+**2.1) Create the working folder and enter it::**
 
 ```text
 python3 -m venv csr1kv
