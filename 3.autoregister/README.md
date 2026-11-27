@@ -31,19 +31,19 @@ Variables:
 
 **STORAGE_ID:** Hardcoded as "Servidor-PBS",Sets the Local Name that will appear in the Proxmox VE "Storage" list.
 
-Key Functionalities
-Interactive Configuration: Prompts the user for the PBS IP, Datastore name, and the unique SSL Fingerprint for a secure handshake.
+**Key Functionalities:**
 
-Credential Security: Uses read -s to capture the password, ensuring it is not printed to the terminal screen during input.
+**Interactive Configuration:** Prompts the user for the PBS IP, Datastore name, and the unique SSL Fingerprint for a secure handshake.
 
-Automated Storage Registration: Executes pvesm add pbs, which handles the backend configuration and creates the storage entry (ID: Servidor-PBS) in PVE.
+**Credential Security:** Uses read -s to capture the password, ensuring it is not printed to the terminal screen during input.
 
-Status Verification: Runs a post-execution check using pvesm status to confirm the new storage is online and reachable.
+**Automated Storage Registration:** Executes pvesm add pbs, which handles the backend configuration and creates the storage entry (ID: Servidor-PBS) in PVE.
+
+**Status Verification:** Runs a post-execution check using pvesm status to confirm the new storage is online and reachable.
 
 Why use this?
-Linking a Backup Server is a critical step for Disaster Recovery. This script ensures that all required parameters (especially the long Fingerprint string) are entered correctly, reducing the risk of manual configuration errors.
 
-**pyATS =** The infrastructure for organizing, running, and reporting automated network tests in a professional way.
+Linking a Backup Server is a critical step for **Disaster Recovery**. This script ensures that all required parameters (especially the long Fingerprint string) are entered correctly, reducing the risk of manual configuration errors.
 
 ## 2. Topology and BGP Neighbor Establishment
 
