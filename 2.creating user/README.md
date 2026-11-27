@@ -30,13 +30,13 @@ Este script crea una cuenta de servicio dentro de PBS, creando un usuario dedica
 
 Key Functionalities
 
-Identity Management: Creates a new user within the internal PBS realm (@pbs).
+**Identity Management:** Creates a new user within the internal **PBS realm (@pbs)**.
 
-Secure Input: Uses the -s flag for the password prompt, ensuring the password is not visible on the screen while the user types it.
+**Secure Input:** Uses the -s flag for the password prompt, ensuring the password is not visible on the screen while the user types it.
 
-ACL (Access Control List) Configuration: Automatically assigns the DatastoreBackup role to the new user.
+**ACL (Access Control List):** Automatically assigns the **DatastoreBackup role** to the new user.
 
-Path Mapping: Correctly maps the permission to the internal PBS path format: /datastore/DATASTORE_NAME.
+**Path Mapping:** Correctly maps the permission to the internal PBS path format: /datastore/DATASTORE_NAME.
 
 Use Case
 Use this script when you need to connect a Proxmox VE (PVE) node to your Backup Server. Instead of sharing the master password, you create a unique user for that specific node and its designated storage.
