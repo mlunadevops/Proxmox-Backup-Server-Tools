@@ -23,7 +23,9 @@ Este script crea una cuenta de servicio dentro de PBS, creando un usuario dedica
 **Variables:**
 
 **NEW_USER:** Defines the name, appends @pbs to this to place the user.
+
 **DATASTORE:** Specifies which storage folder the user is allowed to access.
+
 **NEW_PASS:** Password. The **-s flag** ensures the password doesn't leak in the terminal history.
 
 Key Functionalities
