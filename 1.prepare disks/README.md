@@ -1,7 +1,7 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
 ## Configuring PBS From Scratch
-**CCNP Miguelangel Luna**
+**Miguelangel Luna**
 ---
 
 ## CONTENT:
