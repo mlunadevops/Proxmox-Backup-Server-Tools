@@ -1,6 +1,6 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
-## Configuring PBS From Scratch
+## Proxmox VE to PBS Linker.
 **Miguelangel Luna**
 ---
 
@@ -14,7 +14,11 @@
 
 ## 1. Introduction and Theoretical Framework
 
-Script Description: Proxmox VE to PBS Linker
+![PBS Fingerprint](images/01PBSregister.png)
+
+
+Script Description: Proxmox VE to PBS Linker.
+
 This script automates the process of connecting a Proxmox Virtual Environment (PVE) node to a Proxmox Backup Server (PBS). Instead of manually navigating the Web GUI, this script uses the pvesm (Proxmox External Storage Manager) command-line tool to establish a secure link between the two systems.
 
 Variables:
@@ -47,7 +51,7 @@ Linking a Backup Server is a critical step for **Disaster Recovery**. This scrip
 
 ## 2. Topology and BGP Neighbor Establishment
 
-![BGP WEIGTH](images/01Topologia.jpg)
+![PBS Fingerprint](images/01PBSregister.png)
 
 ## 3. IMPLEMENTATION:
 
