@@ -18,8 +18,7 @@ Requisito obtener el Fingerprint desde PBS.
 
 ![PBS Fingerprint](images/01PBSregister.png)
 
-
-Script Description: Proxmox VE to PBS Linker.
+Script Description: Proxmox VE to PBS Linker, este script corre en PVE (Promox Server).
 
 This script automates the process of connecting a Proxmox Virtual Environment (PVE) node to a Proxmox Backup Server (PBS). Instead of manually navigating the Web GUI, this script uses the pvesm (Proxmox External Storage Manager) command-line tool to establish a secure link between the two systems.
 
