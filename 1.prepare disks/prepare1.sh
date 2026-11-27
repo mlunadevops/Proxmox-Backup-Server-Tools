@@ -1,14 +1,14 @@
 #!/bin/bash
 set -e # Exit immediately if a command fails
 
-# --- 1. DETECT SYSTEM DISK ---
-# Finds the physical disk holding the root (/) partition
-ROOT_PART=$(findmnt -nvo SOURCE /)
-SYSTEM_DISK=$(lsblk -no PKNAME "$ROOT_PART" | head -n1)
+# --- 1. DETECT SYSTEM DISK (Supports LVM, MDRAID & standard partitions) ---
+ROOT_SRC=$(findmnt -nvo SOURCE /)
+SYSTEM_DISKS=$(lsblk -no PKNAME "$ROOT_SRC" 2>/dev/null)
 
-# Fallback if PKNAME is empty (e.g., simple partitions)
-if [[ -z "$SYSTEM_DISK" ]]; then
-    SYSTEM_DISK=$(echo "$ROOT_PART" | sed 's/[0-9]*//g' | sed 's/p[0-9]*//g' | sed 's/\/dev\///g')
+# If LVM or RAID, climb one more level to get the underlying physical disk(s)
+if [[ -n "$SYSTEM_DISKS" ]]; then
+    PARENT_DISKS=$(for d in $SYSTEM_DISKS; do lsblk -no PKNAME "/dev/$d" 2>/dev/null; done | sort -u)
+    [[ -n "$PARENT_DISKS" ]] && SYSTEM_DISKS="$PARENT_DISKS"
 fi
 
 # --- 2. DISPLAY DISK INFO ---
@@ -16,7 +16,7 @@ echo "----------------------------------------------------------"
 echo "Current Disk Configuration:"
 lsblk -o NAME,SIZE,TYPE,MOUNTPOINTS
 echo "----------------------------------------------------------"
-echo "SYSTEM WARNING: OS detected on: /dev/$SYSTEM_DISK"
+echo "SYSTEM WARNING: OS physical disk(s): ${SYSTEM_DISKS:-unknown}"
 echo "----------------------------------------------------------"
 
 # --- 3. INTERACTIVE USER VARIABLES ---
@@ -30,10 +30,12 @@ read -p "Enter ZFS Pool name: " POOL_NAME
 DISK_A_RAW=${DISK_A_RAW#/dev/}
 DISK_B_RAW=${DISK_B_RAW#/dev/}
 
-if [[ "$DISK_A_RAW" == "$SYSTEM_DISK" || "$DISK_B_RAW" == "$SYSTEM_DISK" ]]; then
-    echo "ERROR: Safety Stop! You cannot use the system disk ($SYSTEM_DISK)."
-    exit 1
-fi
+for sys_disk in $SYSTEM_DISKS; do
+    if [[ "$DISK_A_RAW" == "$sys_disk" || "$DISK_B_RAW" == "$sys_disk" ]]; then
+        echo "ERROR: Safety Stop! You cannot use the system disk ($sys_disk)."
+        exit 1
+    fi
+done
 
 if [[ ! -b "/dev/$DISK_A_RAW" ]]; then
     echo "ERROR: Device /dev/$DISK_A_RAW does not exist."
@@ -45,6 +47,10 @@ if [[ -z "$DISK_B_RAW" ]]; then
     DISK_A="/dev/$DISK_A_RAW"
     echo "Mode: SINGLE DISK on $DISK_A"
 else
+    if [[ ! -b "/dev/$DISK_B_RAW" ]]; then
+        echo "ERROR: Device /dev/$DISK_B_RAW does not exist."
+        exit 1
+    fi
     if [[ "$DISK_A_RAW" == "$DISK_B_RAW" ]]; then
         echo "ERROR: Cannot mirror a disk to itself."
         exit 1
