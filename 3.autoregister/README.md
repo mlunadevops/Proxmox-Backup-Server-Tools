@@ -50,11 +50,9 @@ Why use this?
 
 Linking a Backup Server is a critical step for **Disaster Recovery**. This script ensures that all required parameters (especially the long Fingerprint string) are entered correctly, reducing the risk of manual configuration errors.
 
-## 2. Topology and BGP Neighbor Establishment
+## 2. IMPLEMENTATION:
 
-![PBS Fingerprint](images/01PBSregister.png)
-
-## 3. IMPLEMENTATION:
+![PBS Fingerprint](images/01PBSautoregister.png)
 
 The script is designed for Proxmox Backup Server (PBS) and will give options to Disable the Enterprise Repo, Add/Correct PBS Sources, Enable the No-Subscription Repo, Add Test Repo, Disable Subscription Nag, Update Proxmox Backup Server and Reboot PBS:
 
