@@ -22,7 +22,7 @@ This script automates the process of connecting a Proxmox Virtual Environment (P
 
 
 
-## **Variables:**
+## **Variables (User Input):**
 
 **PBS_IP:** Captures the IP of Proxmox Backup Server.
 
