@@ -8,7 +8,7 @@
 
 ## CONTENT:
 
-![PBS script](images/createuser.svg)
+
 
 ## 1. Introduction and Theoretical Framework
 
@@ -49,6 +49,8 @@ The script uses these variables to perform two main actions:
 **User Creation:** Uses **$NEW_USER** and **$NEW_PASS** to register the account.
 
 **Permission Assignment:** Uses **$DATASTORE** and **$NEW_USER** to link the account to a specific storage area with the DatastoreBackup role.
+
+![PBS script](images/createuser.svg)
 
 ## 2. IMPLEMENTATION:
 
