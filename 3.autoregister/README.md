@@ -38,7 +38,7 @@ This script automates the process of connecting a Proxmox Virtual Environment (P
 
 ## Use Case:
 
-Use this script when you need to link a PBS instance to a PVE cluster as a backup storage. It automates pvesm add pbs using a specific datastore, a dedicated PBS user, and the server's TLS fingerprint—then verifies the storage is active
+Use this script when you need to link a PBS instance to a PVE cluster as a backup storage. It automates pvesm add pbs using a specific datastore, a dedicated PBS user, and the server's TLS fingerprint—then verifies the storage is active.
 
 ## **Key Functionalities:**
 
