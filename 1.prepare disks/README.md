@@ -41,6 +41,10 @@ Variable	Origen	Descripción	Ejemplo / Valores:
 
 **ZFS Optimization:** Applies best-practice settings, including lz4 compression and atime=off for improved performance.
 
+## Use Case:
+
+Use this script when you need to connect a Proxmox VE (PVE) node to your Backup Server. Instead of sharing the master password, you create a unique user for that specific node and its designated storage.
+
 ## Logic & Flow:
 
 **System Identification:** It finds the /dev/ path of the OS drive (obtiene los discos fisicos disponibles en el PBS).
