@@ -62,4 +62,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Back
 
 ![Create User](images/01Createuser.png)
 
+![Usuario Creado](images/Userprovisioning.png)
+
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
