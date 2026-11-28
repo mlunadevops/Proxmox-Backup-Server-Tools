@@ -10,7 +10,7 @@
 
 ## 1. Introduction and Theoretical Framework
 
-Requisito obtener el Fingerprint desde el Proxmox Backup Server **PBS**.
+**Requirement: obtain the Fingerprint from the Proxmox Backup Server PBS**
 
 ![PBS Fingerprint](images/01PBSregister.png)
 
