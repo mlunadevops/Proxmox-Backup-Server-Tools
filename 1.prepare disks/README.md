@@ -18,7 +18,14 @@
 
 This script streamlines the post-installation storage setup for Proxmox Backup Server. It detects the system disk to prevent accidental wipes, configures ZFS (Single or Mirror), and integrates the new storage directly into the PBS management system.
 
-## 2. Variables:
+## 2. Variables (User Input):
+
+
+Variable	Origen	Descripción	Ejemplo / Valores
+EMAIL	read -p "Enter notification email:"	Correo de notificación asignado a root@pam	admin@dominio.com
+DISK_A_RAW	read -p "Enter FIRST disk:"	Primer disco físico para el pool ZFS	sdb, nvme0n1
+DISK_B_RAW	read -p "Enter SECOND disk for Mirror:"	Segundo disco para MIRROR. Vacío → SINGLE	sdc, vacío
+POOL_NAME	read -p "Enter ZFS Pool name:"	Nombre del pool ZFS y del datastore PBS	ZFSgalacpool
 
 
 
