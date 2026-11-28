@@ -20,7 +20,7 @@ This script streamlines the post-installation storage setup for Proxmox Backup S
 
 ## 2. Variables:
 
-![BGP WEIGTH](images/01Topologia.jpg)
+
 
 ## 3. IMPLEMENTATION:
 
