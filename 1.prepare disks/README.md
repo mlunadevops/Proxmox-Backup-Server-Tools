@@ -12,9 +12,10 @@
 
 [Comunity Scripts](https://community-scripts.org/scripts/post-pbs-install?id=post-pbs-install&category=Proxmox%20&%20Virtualization=)
 
-## 1. Introduction and Theoretical Framework
+## 1. Introduction and Theoretical Framework:
 
-**pyATS =**
+**This scripts (prepare.sh)**: create a datastore and prepare the physical disk in RAID 1 or alone if you want.
+
 
 ## 2. Topology and BGP Neighbor Establishment
 
