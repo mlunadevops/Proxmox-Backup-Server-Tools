@@ -36,10 +36,6 @@ This script automates the process of connecting a Proxmox Virtual Environment (P
 
 **STORAGE_ID:** Hardcoded as "Servidor-PBS",Sets the Local Name that will appear in the Proxmox VE "Storage" list.
 
-## Use Case:
-
-Use this script when you need to link a **PBS** instance to a **PVE cluster as a backup storage**. It automates pvesm add pbs using a specific datastore, a dedicated PBS user, and the server's TLS fingerprint—then verifies the storage is active.
-
 ## **Key Functionalities:**
 
 **Interactive Configuration:** Prompts the user for the PBS IP, Datastore name, and the unique SSL Fingerprint for a secure handshake.
@@ -53,6 +49,10 @@ Use this script when you need to link a **PBS** instance to a **PVE cluster as a
 Why use this?
 
 Linking a Backup Server is a critical step for **Disaster Recovery**. This script ensures that all required parameters (especially the long Fingerprint string) are entered correctly, reducing the risk of manual configuration errors.
+
+## Use Case:
+
+Use this script when you need to link a **PBS** instance to a **PVE cluster as a backup storage**. It automates pvesm add pbs using a specific datastore, a dedicated PBS user, and the server's TLS fingerprint—then verifies the storage is active.
 
 ## 2. IMPLEMENTATION:
 
