@@ -67,4 +67,6 @@ A user provisioned in the **dtdevops** datastore:
 ![Usuario Creado](images/Userprovisioning.png)
 
 
+![Permisos de Usuario](images/Userpermissions.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
