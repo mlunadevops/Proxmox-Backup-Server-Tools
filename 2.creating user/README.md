@@ -1,7 +1,7 @@
 
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
-## PBS Service Account Creator
+## PBS Service Account Creator (This script must be run on Proxmox Backup Server.)
 **CCNP Miguelangel Luna**
 
 ---
