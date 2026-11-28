@@ -41,23 +41,13 @@ Use this script when you need to connect a Proxmox VE (PVE) node to your Backup 
 
 ## Logic & Flow:
 
-**System Identification:** It finds the /dev/ path of the OS drive (obtiene los discos fisicos disponibles en el PBS).
-
-**User Input:** Prompts for notification email, disk identifiers (e.g., sdb, sdc), and the desired pool name.
-
-**Safety Validation:** Blocks the script if the user selects the OS drive or tries to mirror a disk to itself.
-
-**Disk Preparation:** Uses wipefs to clear existing signatures/partitions.
-
-**Creation & Tuning:** Creates the ZFS pool with ashift=12 (standard for modern 4K sector drives).
-
 **Verification:** Checks the health of the pool and confirms registration within the PBS environment.
 
 Script detects and displays the available physical disks in PBS, allows you to create a **RAID 1** in software with the disks you specify, and will create a **ZFS datastore** (the place where backups will be stored). The variables that the user must add are:
 
 Script Overview (prepare.sh): Automated ZFS Pool & PBS Datastore Creator:
 
-![Prepare Disk](images/preparedisk.svg)
+![Flujo](images/preparedisk.svg)
 
 
 ## 2. IMPLEMENTATION:
