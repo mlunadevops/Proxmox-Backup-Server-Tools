@@ -18,7 +18,7 @@ This script automates the creation of a Service Account within Proxmox Backup Se
 
 This script creates a service account inside PBS, creating a dedicated user with specific access to the datastore created in step 1.
 
-**Script Description:** PBS Service Account Creator **(este script corre en PBS)**.
+**Script Description:** PBS Service Account Creator.
 
 **Variables:**
 
