@@ -60,6 +60,8 @@ The script uses these variables to perform two main actions:
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/2.creating%20user/user.sh)"
 ```
 
+## 3. OUTPUT:
+
 ![Create User](images/01Createuser.png)
 
 A user provisioned in the **dtdevops** datastore:
