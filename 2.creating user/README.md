@@ -8,6 +8,8 @@
 
 ## CONTENT:
 
+![PBS script](images/createuser.svg)
+
 ## 1. Introduction and Theoretical Framework
 
 **Service Account or API Token in (PBS):** being associated with a datastore is mainly needed to enable secure authentication and automation of external systems (such as Proxmox VE, Terraform scripts, monitoring tools, or CI/CD pipelines) without having to use the credentials of a human user (such as root@pam).
