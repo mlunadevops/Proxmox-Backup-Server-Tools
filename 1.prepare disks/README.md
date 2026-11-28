@@ -77,6 +77,13 @@ Use this script when you need to connect a Proxmox VE (PVE) node to your Backup 
 
 **Verification:** Checks the health of the pool and confirms registration within the PBS environment.
 
+Script detects and displays the available physical disks in PBS, allows you to create a RAID 1 in software with the disks you specify, and will create a ZFS datastore (the place where backups will be stored). The variables that the user must add are:
+
+Script Overview (prepare.sh): Automated ZFS Pool & PBS Datastore Creator:
+
+![Prepare Disk](images/preparedisk.svg)
+
+
 ## 2. IMPLEMENTATION:
 
 The script is designed for Proxmox Backup Server (PBS) and will give options to Disable the Enterprise Repo, Add/Correct PBS Sources, Enable the No-Subscription Repo, Add Test Repo, Disable Subscription Nag, Update Proxmox Backup Server and Reboot PBS:
@@ -98,11 +105,6 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Back
 
 ## Logic & Flow:
 
-Script detects and displays the available physical disks in PBS, allows you to create a RAID 1 in software with the disks you specify, and will create a ZFS datastore (the place where backups will be stored). The variables that the user must add are:
-
-Script Overview (prepare.sh): Automated ZFS Pool & PBS Datastore Creator:
-
-![Prepare Disk](images/preparedisk.svg)
 
 
 Pantallas:
