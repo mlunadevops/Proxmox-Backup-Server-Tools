@@ -54,19 +54,23 @@ Linking a Backup Server is a critical step for **Disaster Recovery**. This scrip
 
 Use this script when you need to link a **PBS** instance to a **PVE cluster as a backup storage**. It automates pvesm add pbs using a specific datastore, a dedicated PBS user, and the server's TLS fingerprint—then verifies the storage is active.
 
+## Logic & Flow:
+
+![PBS Post-Install](images/autoregister.svg)
+
 ## 2. IMPLEMENTATION:
 
 ![PBS Fingerprint](images/01PBSautoregister.png)
 
 The script is designed for Proxmox Backup Server (PBS) and will give options to Disable the Enterprise Repo, Add/Correct PBS Sources, Enable the No-Subscription Repo, Add Test Repo, Disable Subscription Nag, Update Proxmox Backup Server and Reboot PBS:
 
-**1.1)** Run the following command:
+**2.1)** Run the following command:
 
 ```text
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/3.autoregister/autoregister.sh)"
 ```
 
-![PBS Post-Install](images/autoregister.svg)
+
 
 
 
