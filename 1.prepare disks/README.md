@@ -15,7 +15,7 @@
 
 ## 1. Introduction and Theoretical Framework:
 
-**This scripts (prepare.sh)**: create a datastore and prepare the physical disk in RAID 1 or alone if you want.
+**This scripts (prepare.sh)**: create a datastore and prepare the physical disk in **RAID 1** or alone if you want.
 
 This script streamlines the post-installation storage setup for Proxmox Backup Server. It detects the system disk to prevent accidental wipes, configures ZFS (Single or Mirror), and integrates the new storage directly into the PBS management system.
 
