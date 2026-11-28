@@ -23,17 +23,17 @@ This script streamlines the post-installation storage setup for Proxmox Backup S
 
 On a newly installed PBS server, backup storage must be configured manually:
 
-Identify the system disk so as not to delete it by mistake.
+**1)** Identify the system disk so as not to delete it by mistake.
 
-Format the data disks.
+**2)** Format the data disks.
 
-Create a ZFS pool (single or mirror).
+**3)** Create a ZFS pool (single or mirror).
 
-Apply optimizations for backup workloads.
+**4)** Apply optimizations for backup workloads.
 
-Register the datastore in PBS.
+**5)** Register the datastore in PBS.
 
-Configure the notification email for root@pam.
+**6)** Configure the notification email for root@pam.
 
 This process is repetitive, prone to human error (especially the risk of deleting the OS disk), and not standardized across installations. The script automates the entire flow with prior security validations.
 
