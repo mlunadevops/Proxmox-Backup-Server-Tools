@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460">
+  <style>
+    @keyframes pulseNode {
+      0%, 100% { stroke-opacity: 1; }
+      50% { stroke-opacity: 0.55; }
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -40; }
+    }
+    @keyframes flowPulse {
+      0% { stroke-dashoffset: 60; opacity: 0.25; }
+      50% { opacity: 1; }
+      100% { stroke-dashoffset: -60; opacity: 0.25; }
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+    .node-main { animation: pulseNode 4s ease-in-out infinite; }
+    .dash-anim { animation: dashMove 2.5s linear infinite; }
+    .flow-anim { animation: flowPulse 3s linear infinite; }
+    .blink { animation: blinkDot 2s ease-in-out infinite; }
+  </style>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="980" height="460" fill="#0B1016"/>
+
+  <!-- ================= HEADER ================= -->
+  <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">PROXMOX BACKUP SERVER — SERVICE ACCOUNT PROVISIONING</text>
+  <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#8B949E">PBS User Creation &amp; ACL Assignment Flow — /datastore/{target} · Role: DatastoreBackup</text>
+
+  <!-- ================= LEFT CONTAINER (OPERATOR / INPUT) ================= -->
+  <rect x="20" y="72" width="270" height="340" rx="4" fill="#161B22" fill-opacity="0.55" stroke="#30363D" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="32" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E" letter-spacing="1">OPERATOR / SHELL INPUT</text>
+
+  <!-- Input node: NEW_USER -->
+  <rect x="40" y="108" width="230" height="60" rx="6" fill="#1C2128" stroke="#58A6FF" stroke-width="2" class="node-main"/>
+  <text x="155" y="128" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">NEW_USER</text>
+  <text x="155" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">variable: username</text>
+  <text x="155" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">e.g. pve-backup</text>
+
+  <!-- Input node: NEW_PASS -->
+  <rect x="40" y="182" width="230" height="54" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="155" y="202" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">NEW_PASS</text>
+  <text x="155" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">read -s · secret</text>
+
+  <!-- Input node: DATASTORE -->
+  <rect x="40" y="250" width="230" height="54" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="155" y="270" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">DATASTORE</text>
+  <text x="155" y="286" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">e.g. ZFSgalacpool</text>
+
+  <!-- Script label -->
+  <rect x="40" y="320" width="230" height="44" rx="6" fill="#161B22" stroke="#484F58" stroke-width="1.5"/>
+  <text x="155" y="338" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">#!/bin/bash</text>
+  <text x="155" y="353" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">proxmox-backup-manager</text>
+
+  <!-- ================= CENTER WAN / TRANSPORT ================= -->
+  <rect x="310" y="72" width="360" height="340" rx="4" fill="none" stroke="#21262D" stroke-width="1.2"/>
+  <text x="490" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E" letter-spacing="1">PBS API / REALM TRANSPORT</text>
+
+  <!-- Central tunnel: user create -->
+  <rect x="340" y="108" width="300" height="64" rx="6" fill="rgba(63,185,80,0.12)" stroke="#3FB950" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="490" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#3FB950">COMMAND · USER CREATE</text>
+  <text x="490" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">user create $NEW_USER@pbs</text>
+  <text x="490" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">--password $NEW_PASS</text>
+  <!-- Flow line user create -->
+  <line x1="270" y1="138" x2="340" y2="138" stroke="#3FB950" stroke-width="1.6" stroke-dasharray="6,5" class="flow-anim"/>
+
+  <!-- Central tunnel: ACL update -->
+  <rect x="340" y="198" width="300" height="64" rx="6" fill="rgba(63,185,80,0.12)" stroke="#3FB950" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="490" y="216" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#3FB950">COMMAND · ACL UPDATE</text>
+  <text x="490" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">acl update /datastore/$DATASTORE</text>
+  <text x="490" y="248" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">DatastoreBackup --auth-id $NEW_USER@pbs</text>
+  <!-- Flow line ACL -->
+  <line x1="270" y1="228" x2="340" y2="228" stroke="#3FB950" stroke-width="1.6" stroke-dasharray="6,5" class="flow-anim" style="animation-delay: 1s;"/>
+
+  <!-- Session box: BGP-like control (API session) -->
+  <rect x="350" y="290" width="280" height="36" rx="4" fill="#161B22" stroke="#D29922" stroke-width="1.2"/>
+  <text x="490" y="304" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#D29922">SESSION · AUTH &amp; CONTROL</text>
+  <text x="490" y="318" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#D29922">$NEW_USER@pbs · realm=pbs</text>
+  <!-- Dashed gold connector to left -->
+  <line x1="270" y1="308" x2="350" y2="308" stroke="#D29922" stroke-width="1.2" stroke-dasharray="4,3" class="dash-anim"/>
+  <!-- Dashed gold connector to right -->
+  <line x1="630" y1="308" x2="690" y2="308" stroke="#D29922" stroke-width="1.2" stroke-dasharray="4,3" class="dash-anim"/>
+
+  <!-- ================= RIGHT CONTAINER (PBS SERVER) ================= -->
+  <rect x="690" y="72" width="270" height="340" rx="4" fill="#161B22" fill-opacity="0.55" stroke="#30363D" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="702" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E" letter-spacing="1">PROXMOX BACKUP SERVER</text>
+
+  <!-- PBS node main -->
+  <rect x="710" y="108" width="230" height="60" rx="6" fill="#1C2128" stroke="#58A6FF" stroke-width="2" class="node-main"/>
+  <text x="825" y="128" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">PBS SERVER</text>
+  <text x="825" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">proxmox-backup-manager</text>
+  <text x="825" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">realm: pbs</text>
+
+  <!-- User node secondary -->
+  <rect x="710" y="182" width="230" height="54" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="825" y="202" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">USER ACCOUNT</text>
+  <text x="825" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">$NEW_USER@pbs</text>
+
+  <!-- Datastore node secondary -->
+  <rect x="710" y="250" width="230" height="54" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="825" y="270" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">DATASTORE</text>
+  <text x="825" y="286" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">/datastore/$DATASTORE</text>
+
+  <!-- ACL / Role node secondary -->
+  <rect x="710" y="320" width="230" height="44" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="825" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">ACL · ROLE</text>
+  <text x="825" y="353" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">DatastoreBackup</text>
+
+  <!-- Internal connections right side -->
+  <line x1="825" y1="168" x2="825" y2="182" stroke="#484F58" stroke-width="1.5"/>
+  <line x1="825" y1="236" x2="825" y2="250" stroke="#484F58" stroke-width="1.5"/>
+  <line x1="825" y1="304" x2="825" y2="320" stroke="#484F58" stroke-width="1.5"/>
+
+  <!-- Status dot -->
+  <circle cx="940" cy="118" r="4" fill="#3FB950" class="blink"/>
+
+  <!-- ================= FOOTER ================= -->
+  <line x1="20" y1="426" x2="960" y2="426" stroke="#21262D" stroke-width="1"/>
+
+  <text x="110" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="bold" fill="#58A6FF">1 · INPUT VARIABLES</text>
+  <text x="330" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">2 · USER CREATE</text>
+  <text x="550" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">3 · ACL UPDATE</text>
+  <text x="790" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">4 · READY TO USE</text>
+
+  <!-- Footer separators -->
+  <text x="220" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#30363D">›</text>
+  <text x="440" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#30363D">›</text>
+  <text x="660" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#30363D">›</text>
+</svg>
