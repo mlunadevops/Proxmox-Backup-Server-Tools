@@ -44,8 +44,6 @@ Use Case:
 
 Use this script when you need to connect a Proxmox VE (PVE) node to your Backup Server. Instead of sharing the master password, you create a unique user for that specific node and its designated storage.
 
-https://github.com/mlunadevops/Proxmox-Backup-Server-Tools/tree/main/1.prepare%20disks
-
 ## Logic & Flow:
 
 The script uses these variables to perform two main actions:
