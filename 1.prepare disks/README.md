@@ -14,7 +14,7 @@
 
 ## 1. Introduction and Theoretical Framework
 
-**pyATS =** The infrastructure for organizing, running, and reporting automated network tests in a professional way.
+**pyATS =**
 
 ## 2. Topology and BGP Neighbor Establishment
 
