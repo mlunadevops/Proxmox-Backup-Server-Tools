@@ -16,6 +16,8 @@
 
 **This scripts (prepare.sh)**: create a datastore and prepare the physical disk in RAID 1 or alone if you want.
 
+This script streamlines the post-installation storage setup for Proxmox Backup Server. It detects the system disk to prevent accidental wipes, configures ZFS (Single or Mirror), and integrates the new storage directly into the PBS management system.
+
 ## 2. Variables:
 
 ![BGP WEIGTH](images/01Topologia.jpg)
@@ -39,37 +41,14 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Back
 ```
 ![Implementar Datastores](images/02curl.png)
 
-
-
 ## Logic & Flow:
 
 ![Prepare Disk](images/preparedisk.svg)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Script Overview (prepare.sh): Automated ZFS Pool & PBS Datastore Creator:
 
-This script streamlines the post-installation storage setup for Proxmox Backup Server. It detects the system disk to prevent accidental wipes, configures ZFS (Single or Mirror), and integrates the new storage directly into the PBS management system.
+
 
 Script detecta y muestra los discos fisicos disponibles en PBS, permite crear un RAID 1 por software con los discos que indiques, creara un ZFS datastore (lugar donde se guardaran los respaldos). Las variables que debe agregar el usuario son:
 
@@ -91,7 +70,7 @@ POOL_NAME: A custom name for your new ZFS storage pool and PBS datastore.
 Nota: Al escoger un solo disco por ejemplo sda
 
 
-Key Features:
+## Key Features:
 
 Intelligent OS Detection: Uses lsblk and findmnt to identify the physical disk hosting the root partition (even on LVM) to ensure it is never formatted by mistake.
 
