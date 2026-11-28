@@ -1,6 +1,7 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
 ## Configuring PBS From Scratch (This script must be run on Proxmox Backup Server.)
+## Automated ZFS Pool & PBS Datastore Creator
 **Miguelangel Luna**
 ---
 
@@ -53,12 +54,11 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Back
 
 ![Prepare Disk](images/preparedisk.svg)
 
+Script detects and displays the available physical disks in PBS, allows you to create a RAID 1 in software with the disks you specify, and will create a ZFS datastore (the place where backups will be stored). The variables that the user must add are:
 
 Script Overview (prepare.sh): Automated ZFS Pool & PBS Datastore Creator:
 
 
-
-Script detecta y muestra los discos fisicos disponibles en PBS, permite crear un RAID 1 por software con los discos que indiques, creara un ZFS datastore (lugar donde se guardaran los respaldos). Las variables que debe agregar el usuario son:
 
 Pantallas:
 1) Muestra los discos fisicos disponibles.
