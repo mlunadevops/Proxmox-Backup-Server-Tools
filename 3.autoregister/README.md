@@ -18,15 +18,15 @@ Script Description: Proxmox VE to PBS Linker, este script corre en PVE (Promox S
 
 This script automates the process of connecting a Proxmox Virtual Environment (PVE) node to a Proxmox Backup Server (PBS). Instead of manually navigating the Web GUI, this script uses the pvesm (Proxmox External Storage Manager) command-line tool to establish a secure link between the two systems.
 
-Variables:
+## **Variables:**
 
-**PBS_IP:** Captures the network address of the destination server. (PBS) Tells PVE where to find the Backup Server on the network.
+**PBS_IP:** Captures the IP of Proxmox Backup Server.
 
-**STORE:**  Defines the specific target folder on the PBS. Points PVE to the correct backup destination (Datastore).
+**STORE:**  Points PVE to the correct backup destination (Datastore).
 
-**FINGERPRINT:** Provides the SHA-256 SSL certificate string. Ensures the connection is secure and encrypted (Certificate Pinning).
+**FINGERPRINT:** Provides the SHA-256 SSL certificate string. Ensures the connection is secure and encrypted.
 
-**PBS_USER:** Identifies the service account being used, Authenticates the connection (usually user@pbs).
+**PBS_USER:** Identifies the service account being used (usually user@pbs).
 
 **PASS:** Stores the account's password securely, Grants access to the Datastore for writing/reading backups.
 
