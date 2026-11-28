@@ -57,7 +57,7 @@ The script is designed for Proxmox Backup Server (PBS) and will give options to 
 **2.1)** Run the following command:
 
 ```text
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pbs-install.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
 ```
 
 ![PBS Post-Install](images/01PBS.png)
