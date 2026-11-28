@@ -20,7 +20,7 @@ This script creates a service account inside PBS, creating a dedicated user with
 
 **Script Description:** PBS Service Account Creator.
 
-**Variables:**
+## **Variables:**
 
 **NEW_USER:** Defines the user, appends **@pbs** to this to place the user.
 
