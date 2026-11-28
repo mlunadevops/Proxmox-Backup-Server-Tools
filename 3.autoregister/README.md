@@ -32,7 +32,7 @@ This script automates the process of connecting a Proxmox Virtual Environment (P
 
 **STORAGE_ID:** Hardcoded as "Servidor-PBS",Sets the Local Name that will appear in the Proxmox VE "Storage" list.
 
-**Key Functionalities:**
+## **Key Functionalities:**
 
 **Interactive Configuration:** Prompts the user for the PBS IP, Datastore name, and the unique SSL Fingerprint for a secure handshake.
 
