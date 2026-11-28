@@ -62,6 +62,8 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Back
 
 ![Create User](images/01Createuser.png)
 
+A user provisioned in the **dtdevops** datastore:
+
 ![Usuario Creado](images/Userprovisioning.png)
 
 
