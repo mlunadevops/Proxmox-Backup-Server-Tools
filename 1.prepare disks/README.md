@@ -16,6 +16,7 @@
 
 **This scripts (prepare.sh)**: create a datastore and prepare the physical disk in RAID 1 or alone if you want.
 
+![Prepare Disk](images/preparedisk.svg)
 
 ## 2. Variables:
 
