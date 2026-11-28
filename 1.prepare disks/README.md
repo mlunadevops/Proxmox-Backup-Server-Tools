@@ -19,6 +19,24 @@
 
 This script streamlines the post-installation storage setup for Proxmox Backup Server. It detects the system disk to prevent accidental wipes, configures ZFS (Single or Mirror), and integrates the new storage directly into the PBS management system.
 
+## Context and problem:
+
+On a newly installed PBS server, backup storage must be configured manually:
+
+Identify the system disk so as not to delete it by mistake.
+
+Format the data disks.
+
+Create a ZFS pool (single or mirror).
+
+Apply optimizations for backup workloads.
+
+Register the datastore in PBS.
+
+Configure the notification email for root@pam.
+
+This process is repetitive, prone to human error (especially the risk of deleting the OS disk), and not standardized across installations. The script automates the entire flow with prior security validations.
+
 ## Variables (User Input):
 
 Variable	Origen	Descripción	Ejemplo / Valores:
