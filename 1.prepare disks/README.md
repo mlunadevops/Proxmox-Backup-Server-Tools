@@ -52,7 +52,7 @@ Script Overview (prepare.sh): Automated ZFS Pool & PBS Datastore Creator:
 
 ## 2. IMPLEMENTATION:
 
-The script is designed for Proxmox Backup Server (PBS) and will give options to Disable the Enterprise Repo, Add/Correct PBS Sources, Enable the No-Subscription Repo, Add Test Repo, Disable Subscription Nag, Update Proxmox Backup Server and Reboot PBS:
+This script provides options for managing Proxmox VE repositories, including disabling the Enterprise Repo, adding or correcting PVE sources, enabling the No-Subscription Repo, adding the test Repo, disabling the subscription nag, updating Proxmox VE, and rebooting the system.
 
 **2.1)** Run the following command:
 
@@ -60,7 +60,7 @@ The script is designed for Proxmox Backup Server (PBS) and will give options to 
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
 ```
 
-![PBS Post-Install](images/01PBS.png)
+![PVE Post-Install](images/01PBS.png)
 
 **2.2) This scripts (prepare.sh), create a datastore and prepare the physical disk in RAID 1 or alone if you want.**
 
