@@ -96,21 +96,21 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/Proxmo
 
 ![PBS Post-Install](images/01PBS.png)
 
-**1.2) This scripts (prepare.sh), create a datastore and prepare the physical disk in RAID 1 or alone if you want.**
+**2.2) This scripts (prepare.sh), create a datastore and prepare the physical disk in RAID 1 or alone if you want.**
 
 ```text
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/1.prepare%20disks/prepare.sh)"
 ```
 ![Implementar Datastores](images/02curl.png)
 
-## USER OUTPUTS:
+## 3. USER OUTPUTS:
 
 Pantallas:
-1) Muestra los discos fisicos disponibles.
+3.1) Displays the available physical disks.
 
  <img width="576" height="240" alt="image" src="https://github.com/user-attachments/assets/3f83d1ed-9d16-4df8-a5fe-bc8860eea372" />
 
- 2) Solicita las variables, :
+ 3.2) Solicita las variables, :
 
 EMAIL: The email address where Proxmox Backup Server (PBS) will send alerts
 DISK_A_RAW: The identifier of the first physical disk you want to use.
