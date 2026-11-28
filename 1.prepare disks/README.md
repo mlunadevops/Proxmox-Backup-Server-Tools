@@ -72,23 +72,24 @@ Nota: Al escoger un solo disco por ejemplo sda
 
 ## Key Features:
 
-Intelligent OS Detection: Uses lsblk and findmnt to identify the physical disk hosting the root partition (even on LVM) to ensure it is never formatted by mistake.
+**Intelligent OS Detection:** Uses **lsblk** and **findmnt** to identify the physical disk hosting the root partition (even on LVM) to ensure it is never formatted by mistake.
 
-Flexible Redundancy: Supports both Single Disk (no redundancy) and Mirror (RAID 1) configurations based on user input.
+**Flexible Redundancy:** Supports both Single Disk (no redundancy) and Mirror (RAID 1) configurations based on user input.
 
-Proxmox Integration: Automatically updates the root user's email and registers the new ZFS pool as a PBS Datastore using the proxmox-backup-manager CLI.
+**Proxmox Integration:** Automatically updates the root user's email and registers the new ZFS pool as a PBS Datastore using the proxmox-backup-manager CLI.
 
-ZFS Optimization: Applies best-practice settings, including lz4 compression and atime=off for improved performance.
+**ZFS Optimization:** Applies best-practice settings, including lz4 compression and atime=off for improved performance.
 
-Workflow Logic
-System Identification: It finds the /dev/ path of the OS drive (obtiene los discos fisicos disponibles en el PBS).
+## Workflow Logic
 
-User Input: Prompts for notification email, disk identifiers (e.g., sdb, sdc), and the desired pool name.
+**System Identification:** It finds the /dev/ path of the OS drive (obtiene los discos fisicos disponibles en el PBS).
 
-Safety Validation: Blocks the script if the user selects the OS drive or tries to mirror a disk to itself.
+**User Input:** Prompts for notification email, disk identifiers (e.g., sdb, sdc), and the desired pool name.
 
-Disk Preparation: Uses wipefs to clear existing signatures/partitions.
+**Safety Validation:** Blocks the script if the user selects the OS drive or tries to mirror a disk to itself.
 
-Creation & Tuning: Creates the ZFS pool with ashift=12 (standard for modern 4K sector drives).
+**Disk Preparation:** Uses wipefs to clear existing signatures/partitions.
 
-Verification: Checks the health of the pool and confirms registration within the PBS environment.
+**Creation & Tuning:** Creates the ZFS pool with ashift=12 (standard for modern 4K sector drives).
+
+**Verification:** Checks the health of the pool and confirms registration within the PBS environment.
