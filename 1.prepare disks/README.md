@@ -17,7 +17,7 @@
 **This scripts (prepare.sh)**: create a datastore and prepare the physical disk in RAID 1 or alone if you want.
 
 
-## 2. Topology and BGP Neighbor Establishment
+## 2. Variables:
 
 ![BGP WEIGTH](images/01Topologia.jpg)
 
