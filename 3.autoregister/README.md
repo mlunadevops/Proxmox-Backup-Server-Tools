@@ -58,7 +58,7 @@ The script is designed for Proxmox Backup Server (PBS) and will give options to 
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Backup-Server-Tools/main/3.autoregister/autoregister.sh)"
 ```
 
-![PBS Post-Install](images/01PBS.png)
+![PBS Post-Install](images/autoregister.svg)
 
 
 
