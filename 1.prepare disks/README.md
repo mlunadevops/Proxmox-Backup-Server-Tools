@@ -17,19 +17,6 @@ This script streamlines the post-installation storage setup for Proxmox Backup S
 
 ## Context and problem:
 
-On a newly installed PBS server, backup storage must be configured manually:
-
-**1)** Identify the system disk so as not to delete it by mistake.
-
-**2)** Format the data disks.
-
-**3)** Create a ZFS pool (single or mirror).
-
-**4)** Apply optimizations for backup workloads.
-
-**5)** Register the datastore in PBS.
-
-**6)** Configure the notification email for root@pam.
 
 This process is repetitive, prone to human error (especially the risk of deleting the OS disk), and not standardized across installations. The script automates the entire flow with prior security validations.
 
@@ -37,13 +24,6 @@ This process is repetitive, prone to human error (especially the risk of deletin
 
 Variable	Origen	Descripción	Ejemplo / Valores:
 
-**EMAIL:**	Notification email assigned to root@pam  admin@dominio.com.
-
-**DISK_A_RAW:**	First physical disk for the ZFS pool.  
-
-**DISK_B_RAW:** "Enter SECOND disk for Mirror:"	Segundo disco para MIRROR. Vacío → SINGLE	sdc, vacío.
-
-**POOL_NAME:**	Nombre del pool ZFS y del datastore PBS	ZFSgalacpool.
 
 ## Key Funcionalities:
 
