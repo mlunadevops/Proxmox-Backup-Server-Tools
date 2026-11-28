@@ -19,7 +19,7 @@
 
 This script streamlines the post-installation storage setup for Proxmox Backup Server. It detects the system disk to prevent accidental wipes, configures ZFS (Single or Mirror), and integrates the new storage directly into the PBS management system.
 
-## 2. Variables (User Input):
+## Variables (User Input):
 
 Variable	Origen	Descripción	Ejemplo / Valores:
 
@@ -55,11 +55,11 @@ Variable	Origen	Descripción	Ejemplo / Valores:
 
 **Verification:** Checks the health of the pool and confirms registration within the PBS environment.
 
-## 3. IMPLEMENTATION:
+## 2. IMPLEMENTATION:
 
 The script is designed for Proxmox Backup Server (PBS) and will give options to Disable the Enterprise Repo, Add/Correct PBS Sources, Enable the No-Subscription Repo, Add Test Repo, Disable Subscription Nag, Update Proxmox Backup Server and Reboot PBS:
 
-**1.1)** Run the following command:
+**2.1)** Run the following command:
 
 ```text
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pbs-install.sh)"
