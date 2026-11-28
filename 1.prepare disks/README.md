@@ -1,6 +1,6 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
-## Configuring PBS From Scratch
+## Configuring PBS From Scratch (This script must be run on Proxmox Backup Server.)
 **Miguelangel Luna**
 ---
 
