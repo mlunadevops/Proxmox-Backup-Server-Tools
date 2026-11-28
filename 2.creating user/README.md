@@ -18,7 +18,7 @@ This script automates the creation of a Service Account within Proxmox Backup Se
 
 This script creates a service account inside PBS, creating a dedicated user with specific access to the datastore created in step 1.
 
-[1.prepare disks]()
+[1.prepare disks](https://github.com/mlunadevops/Proxmox-Backup-Server-Tools/tree/main/1.prepare%20disks)
 
 **Script Description:** PBS Service Account Creator.
 
