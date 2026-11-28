@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460">
+  <style>
+    @keyframes pulseNode {
+      0%, 100% { stroke-opacity: 1; }
+      50% { stroke-opacity: 0.55; }
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -40; }
+    }
+    @keyframes flowPulse {
+      0% { stroke-dashoffset: 60; opacity: 0.25; }
+      50% { opacity: 1; }
+      100% { stroke-dashoffset: -60; opacity: 0.25; }
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+    .node-main { animation: pulseNode 4s ease-in-out infinite; }
+    .dash-anim { animation: dashMove 2.5s linear infinite; }
+    .flow-anim { animation: flowPulse 3s linear infinite; }
+    .blink { animation: blinkDot 2s ease-in-out infinite; }
+  </style>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="980" height="460" fill="#0B1016"/>
+
+  <!-- ================= HEADER ================= -->
+  <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">PROXMOX BACKUP SERVER — ZFS POOL &amp; DATASTORE DEPLOYMENT</text>
+  <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#8B949E">Automated ZFS Pool Creation (Single/Mirror) · Datastore Registration · root@pam Email Update</text>
+
+  <!-- ================= LEFT CONTAINER (OPERATOR / INPUTS) ================= -->
+  <rect x="20" y="72" width="270" height="340" rx="4" fill="#161B22" fill-opacity="0.55" stroke="#30363D" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="32" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E" letter-spacing="1">OPERATOR / SCRIPT INPUTS</text>
+
+  <!-- Input: EMAIL -->
+  <rect x="40" y="106" width="230" height="46" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="155" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">EMAIL</text>
+  <text x="155" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">root@pam notification</text>
+
+  <!-- Input: DISK_A -->
+  <rect x="40" y="160" width="230" height="46" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="155" y="178" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">DISK_A</text>
+  <text x="155" y="194" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">e.g. /dev/sdb</text>
+
+  <!-- Input: DISK_B -->
+  <rect x="40" y="214" width="230" height="46" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="155" y="232" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">DISK_B</text>
+  <text x="155" y="248" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">optional · mirror</text>
+
+  <!-- Input: POOL_NAME -->
+  <rect x="40" y="268" width="230" height="46" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="155" y="286" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">POOL_NAME</text>
+  <text x="155" y="302" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">e.g. ZFSgalacpool</text>
+
+  <!-- Mode indicator -->
+  <rect x="40" y="322" width="230" height="40" rx="6" fill="#161B22" stroke="#484F58" stroke-width="1.5"/>
+  <text x="155" y="340" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">MODE: SINGLE | MIRROR</text>
+  <text x="155" y="355" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">set -e · safety checks</text>
+
+  <!-- ================= CENTER WAN / TRANSPORT ================= -->
+  <rect x="310" y="72" width="360" height="340" rx="4" fill="none" stroke="#21262D" stroke-width="1.2"/>
+  <text x="490" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E" letter-spacing="1">ZFS / PBS CONTROL PLANE</text>
+
+  <!-- Central: DETECT SYSTEM DISK -->
+  <rect x="340" y="106" width="300" height="52" rx="6" fill="rgba(63,185,80,0.12)" stroke="#3FB950" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="490" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#3FB950">DETECT · SYSTEM DISK</text>
+  <text x="490" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">findmnt / lsblk · PKNAME</text>
+  <line x1="270" y1="132" x2="340" y2="132" stroke="#3FB950" stroke-width="1.6" stroke-dasharray="6,5" class="flow-anim"/>
+
+  <!-- Central: WIPE + ZPOOL CREATE -->
+  <rect x="340" y="168" width="300" height="64" rx="6" fill="rgba(63,185,80,0.12)" stroke="#3FB950" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="490" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#3FB950">WIPE + ZPOOL CREATE</text>
+  <text x="490" y="202" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">wipefs -a · zpool create -f ashift=12</text>
+  <text x="490" y="218" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">mirror $DISK_A $DISK_B</text>
+  <line x1="270" y1="200" x2="340" y2="200" stroke="#3FB950" stroke-width="1.6" stroke-dasharray="6,5" class="flow-anim" style="animation-delay: 1s;"/>
+
+  <!-- Central: ZFS OPTIMIZE + DATASTORE -->
+  <rect x="340" y="244" width="300" height="64" rx="6" fill="rgba(63,185,80,0.12)" stroke="#3FB950" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="490" y="262" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#3FB950">ZFS TUNE + DATASTORE</text>
+  <text x="490" y="278" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">compression=lz4 · atime=off · xattr=sa</text>
+  <text x="490" y="294" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">datastore create $POOL_NAME /$POOL_NAME</text>
+  <line x1="270" y1="276" x2="340" y2="276" stroke="#3FB950" stroke-width="1.6" stroke-dasharray="6,5" class="flow-anim" style="animation-delay: 2s;"/>
+
+  <!-- Session box: CONFIRMATION -->
+  <rect x="350" y="322" width="280" height="36" rx="4" fill="#161B22" stroke="#D29922" stroke-width="1.2"/>
+  <text x="490" y="336" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#D29922">SESSION · SAFETY CONFIRMATION</text>
+  <text x="490" y="350" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#D29922">PROCEED WITH WIPING DATA? (y/N)</text>
+  <line x1="270" y1="340" x2="350" y2="340" stroke="#D29922" stroke-width="1.2" stroke-dasharray="4,3" class="dash-anim"/>
+  <line x1="630" y1="340" x2="690" y2="340" stroke="#D29922" stroke-width="1.2" stroke-dasharray="4,3" class="dash-anim"/>
+
+  <!-- ================= RIGHT CONTAINER (PBS / ZFS RESULT) ================= -->
+  <rect x="690" y="72" width="270" height="340" rx="4" fill="#161B22" fill-opacity="0.55" stroke="#30363D" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="702" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E" letter-spacing="1">PBS SERVER / ZFS RESULT</text>
+
+  <!-- PBS node main -->
+  <rect x="710" y="106" width="230" height="58" rx="6" fill="#1C2128" stroke="#58A6FF" stroke-width="2" class="node-main"/>
+  <text x="825" y="126" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">PBS SERVER</text>
+  <text x="825" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">proxmox-backup-manager</text>
+  <text x="825" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">root@pam · $EMAIL</text>
+
+  <!-- ZFS Pool node -->
+  <rect x="710" y="178" width="230" height="54" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="825" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">ZFS POOL</text>
+  <text x="825" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">$POOL_NAME · ashift=12</text>
+
+  <!-- Datastore node -->
+  <rect x="710" y="246" width="230" height="54" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="825" y="266" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">DATASTORE</text>
+  <text x="825" y="282" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">/$POOL_NAME</text>
+
+  <!-- Verification node -->
+  <rect x="710" y="314" width="230" height="48" rx="6" fill="#1C2128" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="825" y="332" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">VERIFICATION</text>
+  <text x="825" y="348" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">zpool list -v · df -h</text>
+
+  <!-- Internal connections right side -->
+  <line x1="825" y1="164" x2="825" y2="178" stroke="#484F58" stroke-width="1.5"/>
+  <line x1="825" y1="232" x2="825" y2="246" stroke="#484F58" stroke-width="1.5"/>
+  <line x1="825" y1="300" x2="825" y2="314" stroke="#484F58" stroke-width="1.5"/>
+
+  <!-- Status dot -->
+  <circle cx="940" cy="116" r="4" fill="#3FB950" class="blink"/>
+
+  <!-- ================= FOOTER ================= -->
+  <line x1="20" y1="426" x2="960" y2="426" stroke="#21262D" stroke-width="1"/>
+
+  <text x="110" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="bold" fill="#58A6FF">1 · DETECT &amp; INPUT</text>
+  <text x="330" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">2 · SAFETY CHECK</text>
+  <text x="550" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">3 · WIPE &amp; ZPOOL</text>
+  <text x="790" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">4 · VERIFY</text>
+
+  <!-- Footer separators -->
+  <text x="220" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#30363D">›</text>
+  <text x="440" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#30363D">›</text>
+  <text x="660" y="444" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#30363D">›</text>
+</svg>
