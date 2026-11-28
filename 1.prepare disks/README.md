@@ -22,11 +22,13 @@ This script streamlines the post-installation storage setup for Proxmox Backup S
 
 Variable	Origen	Descripción	Ejemplo / Valores:
 
-**EMAIL:**	Notification email assigned to root@pam  admin@dominio.com
-**DISK_A_RAW:**	First physical disk for the ZFS pool   
-**DISK_B_RAW:** "Enter SECOND disk for Mirror:"	Segundo disco para MIRROR. Vacío → SINGLE	sdc, vacío
-**POOL_NAME:**	Nombre del pool ZFS y del datastore PBS	ZFSgalacpool
+**EMAIL:**	Notification email assigned to root@pam  admin@dominio.com.
 
+**DISK_A_RAW:**	First physical disk for the ZFS pool.  
+
+**DISK_B_RAW:** "Enter SECOND disk for Mirror:"	Segundo disco para MIRROR. Vacío → SINGLE	sdc, vacío.
+
+**POOL_NAME:**	Nombre del pool ZFS y del datastore PBS	ZFSgalacpool.
 
 ## 3. IMPLEMENTATION:
 
