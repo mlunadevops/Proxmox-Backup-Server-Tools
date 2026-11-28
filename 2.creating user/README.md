@@ -24,7 +24,7 @@ This script creates a service account inside PBS, creating a dedicated user with
 
 **Variables:**
 
-**NEW_USER:** Defines the name, appends **@pbs** to this to place the user.
+**NEW_USER:** Defines the user, appends **@pbs** to this to place the user.
 
 **DATASTORE:** Specifies which storage folder the user is allowed to access.
 
