@@ -38,8 +38,7 @@ This script automates the process of connecting a Proxmox Virtual Environment (P
 
 ## Use Case:
 
-Use this script when you need to connect a Proxmox VE (PVE) node to your Backup Server. Instead of sharing the master password, you create a unique user for that specific node and its designated storage.
-
+Use this script when you need to link a PBS instance to a PVE cluster as a backup storage. It automates pvesm add pbs using a specific datastore, a dedicated PBS user, and the server's TLS fingerprint—then verifies the storage is active
 
 ## **Key Functionalities:**
 
