@@ -10,11 +10,13 @@
 
 ## 1. Introduction and Theoretical Framework
 
+**Service Account or API Token in (PBS):** being associated with a datastore is mainly needed to enable secure authentication and automation of external systems (such as Proxmox VE, Terraform scripts, monitoring tools, or CI/CD pipelines) without having to use the credentials of a human user (such as root@pam).
+
 This script automates the creation of a Service Account within Proxmox Backup Server (PBS). It is designed to follow the principle of **"least privilege,"** creating a dedicated user with access only to a specific datastore rather than using the administrative root account. 
 
-**Script Description:** PBS Service Account Creator **(este script corre en PBS)**.
+This script creates a service account inside PBS, creating a dedicated user with specific access to the datastore created in step 1.
 
-Este script crea una cuenta de servicio dentro de PBS, creando un usuario dedicado con acceso especifico al datastore creado en el paso 1.
+**Script Description:** PBS Service Account Creator **(este script corre en PBS)**.
 
 **Variables:**
 
