@@ -1,6 +1,6 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
-## Proxmox VE to PBS Linker (Este comando se corre en Proxmox Server PVE).
+## Proxmox VE to PBS Linker "(This command is run on the Proxmox Server PVE)".
 **Miguelangel Luna**
 ---
 
