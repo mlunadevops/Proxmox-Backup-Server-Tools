@@ -103,9 +103,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/mlunadevops/Proxmox-Back
 ```
 ![Implementar Datastores](images/02curl.png)
 
-## Logic & Flow:
-
-
+## USER OUTPUTS:
 
 Pantallas:
 1) Muestra los discos fisicos disponibles.
